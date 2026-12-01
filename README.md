@@ -4,8 +4,8 @@ API REST de uma biblioteca (leitores, livros e empréstimos) feita com Django, D
 
 ## Aluno
 
-- **Nome:** SEU NOME COMPLETO
-- **Matrícula:** SUA MATRICULA
+- **Nome:** Nataniel Martins Menezes
+- **Matrícula:** 202421003
 
 ## Links
 
